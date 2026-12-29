@@ -1,0 +1,16 @@
+#PDF extraction and semantic search
+pymupdf
+sentence-transformers
+
+#Langgraph and Omega checkpointing
+langgraph
+langgraph-checkpoint-sqlite
+
+#Gemini verdict and verification
+langchain-google-genai
+pydantic
+python-dotenv
+
+#Future AI tracing
+fi-instrumentation-otel
+traceAI-langchain

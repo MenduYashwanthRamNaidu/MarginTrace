@@ -1,0 +1,26 @@
+[
+  {
+    "id": "qasper-001",
+    "claim": "QASPER contains 5,049 questions.",
+    "expected_verdict": "supported",
+    "expected_evidence": {
+      "pdf_page": 1,
+      "quote": "a dataset of 5,049 questions over 1,585"
+    }
+  },
+  {
+    "id": "qasper-002",
+    "claim": "Question writers read the full paper before writing their questions.",
+    "expected_verdict": "contradicted",
+    "expected_evidence": {
+      "pdf_page": 1,
+      "quote": "read only the title and abstract"
+    }
+  },
+  {
+    "id": "qasper-003",
+    "claim": "The median time to write a question was exactly seven minutes.",
+    "expected_verdict": "insufficient_evidence",
+    "expected_evidence": null
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "graphs": {
+    "margintrace": "./omega_entry.py:agent"
+  }
+}
