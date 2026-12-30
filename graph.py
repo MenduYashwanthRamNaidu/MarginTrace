@@ -11,7 +11,7 @@ class FactCheckState(TypedDict):
     draft: NotRequired[dict]
     result: NotRequired[dict]
 
-def build_graph(retriever: SemanticRetriever):
+def build_graph(retriever: SemanticRetriever, *, checkpointer=None):
     passages = retriever.passages
     positions = {
         passage["passage_id"]: index
@@ -61,4 +61,4 @@ def build_graph(retriever: SemanticRetriever):
     builder.add_edge("draft_verdict", "verify_verdict")
     builder.add_edge("verify_verdict", END)
 
-    return builder.compile()
+    return builder.compile(checkpointer=checkpointer)

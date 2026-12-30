@@ -13,4 +13,5 @@ passages = [
     for passage in load_passages(pdf_path)
 ]
 
-agent = build_graph(SemanticRetriever(passages))
+retriever = SemanticRetriever(passages)
+agent = build_graph(retriever)
