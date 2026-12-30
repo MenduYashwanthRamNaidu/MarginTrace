@@ -1,26 +1,44 @@
 [
   {
-    "id": "qasper-001",
-    "claim": "QASPER contains 5,049 questions.",
-    "expected_verdict": "supported",
-    "expected_evidence": {
-      "pdf_page": 1,
-      "quote": "a dataset of 5,049 questions over 1,585"
-    }
-  },
-  {
-    "id": "qasper-002",
-    "claim": "Question writers read the full paper before writing their questions.",
+    "id": "qasper-google-search",
+    "claim": "QASPER's questions were collected from actual Google search queries.",
+    "paper_id": null,
     "expected_verdict": "contradicted",
-    "expected_evidence": {
-      "pdf_page": 1,
-      "quote": "read only the title and abstract"
-    }
+    "expected_citation_paper": "qasper"
   },
   {
-    "id": "qasper-003",
-    "claim": "The median time to write a question was exactly seven minutes.",
+    "id": "qasper-median-time",
+    "claim": "The median time to write a QASPER question was exactly seven minutes.",
+    "paper_id": "qasper",
     "expected_verdict": "insufficient_evidence",
-    "expected_evidence": null
+    "expected_citation_paper": null
+  },
+  {
+    "id": "squad-results",
+    "claim": "SQuAD v1.0 contains 107,785 question-answer pairs, and the paper reports human performance of 86.8% F1.",
+    "paper_id": "squad",
+    "expected_verdict": "supported",
+    "expected_citation_paper": "squad"
+  },
+  {
+    "id": "squad-multiple-choice",
+    "claim": "SQuAD v1.0 provides a list of answer choices for every question.",
+    "paper_id": "squad",
+    "expected_verdict": "contradicted",
+    "expected_citation_paper": "squad"
+  },
+  {
+    "id": "nq-search-source",
+    "claim": "Natural Questions uses anonymized queries that people actually submitted to Google Search.",
+    "paper_id": "natural_questions",
+    "expected_verdict": "supported",
+    "expected_citation_paper": "natural_questions"
+  },
+  {
+    "id": "nq-development-annotations",
+    "claim": "The Natural Questions development set contains 7,830 examples, each annotated by five people.",
+    "paper_id": "natural_questions",
+    "expected_verdict": "supported",
+    "expected_citation_paper": "natural_questions"
   }
 ]
