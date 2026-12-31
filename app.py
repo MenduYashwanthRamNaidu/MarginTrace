@@ -4,7 +4,7 @@ import streamlit as st
 from streamlit_pdf_viewer import pdf_viewer
  
 from highlight import highlighted_pdf
- 
+from futureagi_tracing import get_trace_provider, invoke_claim 
  
 DATA_DIR = Path(__file__).resolve().parent / "data"
 ALL_PAPERS = "All papers"
@@ -22,6 +22,8 @@ def paper_title(paper_id: str) -> str:
  
 @st.cache_resource(show_spinner=False)
 def get_agent():
+    get_trace_provider()
+
     from omega_entry import agent
  
     return agent
@@ -57,7 +59,7 @@ def check_claim(claim: str, scope: str) -> dict:
     if scope != ALL_PAPERS:
         inputs["paper_id"] = scope
  
-    output = get_agent().invoke(inputs)
+    output = invoke_claim(get_agent(), inputs)
     if "result" not in output:
         raise RuntimeError("The graph stopped before producing a verdict.")
  
